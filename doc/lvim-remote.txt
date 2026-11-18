@@ -106,9 +106,9 @@ session.
                         a read-only `remote://target/path` scratch; closing
                         it ends the diff session
   sync-up [{subdir}] [{target}] [{layout}]
-                        dry run ➤ review panel ➤ apply (local ➤ remote)
+                        dry run 󰅂 review panel 󰅂 apply (local 󰅂 remote)
   sync-down [{subdir}] [{target}] [{layout}]
-                        dry run ➤ review panel ➤ apply (remote ➤ local)
+                        dry run 󰅂 review panel 󰅂 apply (remote 󰅂 local)
   target [{name}]       choose / set the session-sticky target
   watch [on|off]        toggle upload-on-save (no argument toggles)
 

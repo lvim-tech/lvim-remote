@@ -147,7 +147,7 @@ local function upload(path)
     jobs.upload_file(target, rel, path, function(res)
         if res.ok then
             if config.watch_notify then
-                notify(("%s ➤ %s"):format(rel, name))
+                notify(("%s 󰅂 %s"):format(rel, name))
             end
         else
             notify(

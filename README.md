@@ -71,9 +71,9 @@ require("lvim-remote").setup({})
 :LvimRemote download [target]    " download the remote copy (confirms over a modified buffer)
 :LvimRemote diff [target]        " diff the buffer against its remote copy (remote://… scratch)
 :LvimRemote sync-up [subdir] [target] [float|area|bottom]
-                                 " dry run ➤ review panel ➤ apply (local ➤ remote)
+                                 " dry run 󰅂 review panel 󰅂 apply (local 󰅂 remote)
 :LvimRemote sync-down [subdir] [target] [float|area|bottom]
-                                 " dry run ➤ review panel ➤ apply (remote ➤ local)
+                                 " dry run 󰅂 review panel 󰅂 apply (remote 󰅂 local)
 :LvimRemote target [name]        " choose / set the session-sticky target
 :LvimRemote watch [on|off]       " toggle upload-on-save (no arg = toggle)
 ```

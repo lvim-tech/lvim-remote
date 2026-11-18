@@ -138,7 +138,7 @@ function M.choose_target(root, cfg, cb)
             if confirmed == true and items[index] then
                 local name = items[index]._name
                 sticky[root] = name
-                notify("target ➤ " .. name)
+                notify("target 󰅂 " .. name)
                 if cb then
                     cb(cfg.targets[name], name)
                 end
@@ -185,7 +185,7 @@ function M.upload(explicit)
     resolve_target(root, cfg, explicit, function(target, name)
         jobs.upload_file(target, rel, path, function(res)
             if res.ok then
-                notify(("%s %s ➤ %s"):format(config.icons.send, rel, name))
+                notify(("%s %s 󰅂 %s"):format(config.icons.send, rel, name))
             else
                 notify(("upload failed: %s"):format(vim.trim(res.stderr)), vim.log.levels.ERROR)
             end
@@ -289,7 +289,7 @@ function M.sync(direction, subdir, explicit, layout)
         sticky_layout = layout
     end
     resolve_target(root, cfg, explicit, function(target, name)
-        local arrow = direction == "up" and "➤" or "⬅"
+        local arrow = direction == "up" and "󰅂" or "⬅"
         notify(("dry run %s %s…"):format(arrow, name))
         jobs.rsync(
             target,
@@ -420,7 +420,7 @@ local function execute(sub, rest)
                 notify(("no target '%s'"):format(words[1]), vim.log.levels.ERROR)
             elseif target or words[1] then
                 sticky[r] = target or words[1]
-                notify("target ➤ " .. sticky[r])
+                notify("target 󰅂 " .. sticky[r])
             else
                 M.choose_target(r, c)
             end

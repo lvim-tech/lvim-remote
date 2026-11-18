@@ -192,8 +192,8 @@ function M.review(opts)
     end
 
     local arrow = opts.direction == "up" and "sync-up" or "sync-down"
-    local scope = opts.subdir and opts.subdir ~= "" and (" ➤ " .. opts.subdir) or ""
-    local title = ("%s %s ➤ %s%s"):format(config.title, arrow, opts.target_name, scope)
+    local scope = opts.subdir and opts.subdir ~= "" and (" 󰅂 " .. opts.subdir) or ""
+    local title = ("%s %s 󰅂 %s%s"):format(config.title, arrow, opts.target_name, scope)
 
     local function apply(st)
         applied = true
