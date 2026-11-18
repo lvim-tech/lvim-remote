@@ -210,7 +210,7 @@ function M.review(opts)
             rows = build_rows(rows, refresh),
             footer = {
                 { key = "y", label = "apply", run = apply },
-                { type = "separator", text = "●", style = { padding = { 1, 1 }, hl = "LvimUiFooterSep" } },
+                { type = "separator", text = "\u{f09de}", style = { padding = { 1, 1 }, hl = "LvimUiFooterSep" } },
                 {
                     key = "q/Esc",
                     label = "cancel",
