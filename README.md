@@ -63,6 +63,8 @@ vim.pack.add({
 require("lvim-remote").setup({})
 ```
 
+lvim-pack installs the required plugins by itself (from `lua/lvim-remote/pack.lua`); with any other manager list them as above.
+
 ## Usage
 
 ```vim
