@@ -32,7 +32,7 @@ panel, and nothing destructive executes until you apply exactly what you reviewe
 
 ## Requirements
 
-- Neovim >= 0.12 (`vim.system`, `vim.fs.root`)
+- Neovim >= 0.13 (`vim.system`, `vim.fs.root`)
 - `rsync`, `ssh`, `scp` on the PATH (or absolute paths in the config)
 - [lvim-utils](https://github.com/lvim-tech/lvim-utils) (palette / merge)
 - [lvim-ui](https://github.com/lvim-tech/lvim-ui) (the review panel + choosers)

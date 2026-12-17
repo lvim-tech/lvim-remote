@@ -24,7 +24,7 @@ first, whose pending changes open in a review panel. Nothing destructive
 executes until you apply exactly what you reviewed; `--delete` reaches the
 real run only when the panel showed the deletions.
 
-Requires Neovim >= 0.12, the `rsync`, `ssh`, `scp` binaries, lvim-ui and
+Requires Neovim >= 0.13, the `rsync`, `ssh`, `scp` binaries, lvim-ui and
 lvim-utils. Optional: lvim-hud (the watch statusline chip).
 
 ==============================================================================
